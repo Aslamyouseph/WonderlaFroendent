@@ -1,0 +1,10 @@
+.wonderla-spin {
+  animation: wonderla-spin 1.2s linear infinite;
+  transform-origin: 50% 50%;
+}
+
+@keyframes wonderla-spin {
+  100% {
+    transform: rotate(360deg) translate(-50%, -50%);
+  }
+}
